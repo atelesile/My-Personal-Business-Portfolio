@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Atele Siletoboulagha is a frontend developer and founder of The Sele Group, building responsive websites in Benin City, Nigeria and beyond.">
+<title>Atele Siletoboulagha | The Sele Group - Frontend Developer</title>
+<link rel="stylesheet" href="assets/tailwind.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+    <a href="#" class="font-head font-extrabold text-xl">THE <span class="text-green-400">SELE</span> GROUP</a>
+    <nav aria-label="Primary navigation" class="hidden md:flex gap-7 text-sm font-semibold text-gray-300">
+      <a href="#home" class="hover:text-green-400">Home</a>
+      <a href="#about" class="hover:text-green-400">About</a>
+      <a href="#skills" class="hover:text-green-400">Skills</a>
+      <a href="#projects" class="hover:text-green-400">Work</a>
+      <a href="#contact" class="hover:text-green-400">Contact</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="https://wa.me/2347055176222" class="btn-green hidden sm:inline-flex px-4 py-2 rounded-full text-sm font-bold">Hire Me</a>
+      <button id="menu-button" type="button" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden glass w-10 h-10 rounded-full text-xl leading-none" aria-label="Open navigation">☰</button>
+    </div>
+  </div>
+  <nav id="mobile-menu" aria-label="Mobile navigation" class="mobile-menu md:hidden flex-col mx-5 mb-4 p-3 gap-1 glass rounded-2xl text-sm font-semibold text-gray-200">
+    <a href="#home" class="px-4 py-3 rounded-xl hover:bg-white/5">Home</a>
+    <a href="#about" class="px-4 py-3 rounded-xl hover:bg-white/5">About</a>
+    <a href="#skills" class="px-4 py-3 rounded-xl hover:bg-white/5">Skills</a>
+    <a href="#projects" class="px-4 py-3 rounded-xl hover:bg-white/5">Work</a>
+    <a href="#contact" class="px-4 py-3 rounded-xl hover:bg-white/5">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="pt-28 md:pt-36 pb-16 px-5">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="bg-green-500/15 text-green-400 border border-green-500/30 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest">● AVAILABLE FOR WORK</span>
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-[1.05] mt-6">Hi, I'm <br><span class="grad">Atele Siletoboulagha</span><br>a.k.a Sele</h1>
+      <p class="text-lg md:text-xl text-gray-300 mt-4 font-semibold">Frontend Web Developer | Founder, The Sele Group</p>
+      <p class="text-gray-400 mt-4 leading-relaxed">I build responsive websites for businesses, organizations and creators in Benin City, Edo State and beyond. I focus on clear design, mobile usability and making it easy for customers to take the next step.</p>
+      <div class="flex flex-wrap gap-3 mt-7">
+        <a href="#projects" class="btn-green px-6 py-3 rounded-full font-bold">View My Work →</a>
+        <a href="#contact" class="glass px-6 py-3 rounded-full font-bold">Contact Me</a>
+      </div>
+      <div class="hero-stats flex gap-6 mt-8 text-sm">
+        <div><p class="font-extrabold text-2xl">7</p><p class="text-gray-400">Technologies</p></div>
+        <div><p class="font-extrabold text-2xl">Mobile-first</p><p class="text-gray-400">Responsive design</p></div>
+        <div><p class="font-extrabold text-2xl">Benin City</p><p class="text-gray-400">Edo State, Nigeria</p></div>
+      </div>
+    </div>
+    <div class="portrait-frame relative mx-auto w-full max-w-[420px]">
+      <div class="absolute -inset-3 bg-gradient-to-tr from-green-500 via-blue-500 to-purple-500 rounded-[2rem] blur opacity-60"></div>
+      <img src="assets/Sele.jpg.png" alt="Atele Siletoboulagha - Sele" class="hero-image relative w-full h-[480px] object-cover rounded-[2rem] border-4 border-white/10">
+      <div class="absolute bottom-4 left-4 right-4 glass rounded-2xl p-4 flex justify-between items-center">
+        <div><p class="font-bold">The Sele Group</p><p class="text-xs text-gray-300">Responsive Web Design</p></div>
+        <span class="bg-green-500 text-black text-xs font-extrabold px-3 py-1.5 rounded-full">AVAILABLE</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="px-5 py-14">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8">
+    <div class="glass rounded-3xl p-7">
+      <h2 class="text-3xl font-extrabold">About <span class="text-green-400">Me</span></h2>
+      <p class="text-gray-300 mt-4 leading-relaxed">My name is <b class="text-white">Atele Siletoboulagha</b>, popularly known as <b class="text-white">Sele</b>. I am a frontend developer based in Benin City, Edo State, Nigeria and the founder of <b class="text-white">The Sele Group</b>.</p>
+      <p class="text-gray-300 mt-3 leading-relaxed">I help small businesses, churches, schools, shops and personal brands build a professional online presence with clear, responsive websites that make it easier for customers to learn about them and get in touch.</p>
+      <ul class="mt-5 space-y-2 text-sm text-gray-300">
+        <li>✅ Mobile-first &amp; fully responsive design</li>
+        <li>✅ Clean, modern UI with Tailwind &amp; Bootstrap</li>
+        <li>✅ Interactive pages with JavaScript &amp; React</li>
+        <li>✅ Clear project scope &amp; communication</li>
+      </ul>
+    </div>
+    <div class="glass rounded-3xl p-7">
+      <h3 class="text-2xl font-bold">What I Can Do For You</h3>
+      <div class="grid grid-cols-2 gap-4 mt-5">
+        <div class="bg-white/5 rounded-2xl p-4"><p class="text-2xl">🌐</p><p class="font-bold mt-2">Business Website</p><p class="text-sm text-gray-400">For shops, schools, churches &amp; brands</p></div>
+        <div class="bg-white/5 rounded-2xl p-4"><p class="text-2xl">🛍️</p><p class="font-bold mt-2">Landing Page</p><p class="text-sm text-gray-400">Promote a product or service with a clear call to action</p></div>
+        <div class="bg-white/5 rounded-2xl p-4"><p class="text-2xl">👤</p><p class="font-bold mt-2">Portfolio</p><p class="text-sm text-gray-400">Show your work &amp; get clients</p></div>
+        <div class="bg-white/5 rounded-2xl p-4"><p class="text-2xl">📱</p><p class="font-bold mt-2">Responsive Fix</p><p class="text-sm text-gray-400">Make old site work on phone</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="px-5 py-10">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center">My Core <span class="grad">Skills</span></h2>
+    <p class="text-center text-gray-400 mt-2">Technologies I use for responsive web design</p>
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4 mt-8">
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">🧡</p><p class="font-bold mt-2">HTML</p><p class="text-xs text-gray-400">Structure</p></div>
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">💙</p><p class="font-bold mt-2">CSS</p><p class="text-xs text-gray-400">Styling</p></div>
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">🌊</p><p class="font-bold mt-2">Tailwind</p><p class="text-xs text-gray-400">Utility CSS</p></div>
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">🅱️</p><p class="font-bold mt-2">Bootstrap</p><p class="text-xs text-gray-400">Fast Layout</p></div>
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">⚡</p><p class="font-bold mt-2">JavaScript</p><p class="text-xs text-gray-400">Interactivity</p></div>
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">🐍</p><p class="font-bold mt-2">Python</p><p class="text-xs text-gray-400">Logic &amp; Backend</p></div>
+      <div class="glass rounded-2xl p-5 text-center"><p class="text-3xl">⚛️</p><p class="font-bold mt-2">React</p><p class="text-xs text-gray-400">Modern UI</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="px-5 py-14">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center">Selected <span class="grad">Work</span></h2>
+    <p class="text-center text-gray-400 mt-2">A real example of my approach to responsive design and clear communication.</p>
+    <div class="max-w-3xl mx-auto mt-8">
+      <article class="card glass rounded-3xl overflow-hidden">
+        <div class="h-40 bg-gradient-to-br from-green-500 to-blue-600 flex items-center justify-center text-5xl" aria-hidden="true">💻</div>
+        <div class="p-5">
+          <h3 class="font-bold text-lg">The Sele Group Portfolio</h3>
+          <p class="text-sm text-gray-400 mt-1">A responsive portfolio site introducing my services and making it easy for prospective clients to get in touch.</p>
+          <p class="text-green-400 text-xs font-bold mt-3">HTML • TAILWIND CSS • JAVASCRIPT</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="px-5 py-14">
+  <div class="max-w-4xl mx-auto glass rounded-[2rem] p-7 md:p-10 text-center">
+    <h2 class="text-3xl md:text-4xl font-extrabold">Let's Build Your <span class="grad">Website</span></h2>
+    <p class="text-gray-400 mt-3">Based in Benin City, Edo State and available for projects across Nigeria. Get in touch to discuss yours.</p>
+    <div class="grid sm:grid-cols-2 gap-4 mt-8 text-left">
+      <a href="mailto:atelesile2017@gmail.com" class="contact-card rounded-2xl p-4"><div class="flex items-center gap-3"><span class="text-xl">✉️</span><div><p class="text-xs text-gray-400 tracking-wider">EMAIL</p><p class="font-bold break-all">atelesile2017@gmail.com</p></div></div></a>
+      <a href="https://www.facebook.com/search/top/?q=Atele%20S.%20Smart" class="contact-card rounded-2xl p-4" target="_blank" rel="noopener noreferrer" aria-label="Find Atele S. Smart on Facebook"><div class="flex items-center gap-3"><span class="text-xl">👍</span><div><p class="text-xs text-gray-400 tracking-wider">FACEBOOK</p><p class="font-bold">Atele S. Smart</p></div></div></a>
+      <a href="tel:+2347032553992" class="contact-card rounded-2xl p-4"><div class="flex items-center gap-3"><span class="text-xl">📞</span><div><p class="text-xs text-gray-400 tracking-wider">CALL</p><p class="font-bold">0703&nbsp;255&nbsp;3992</p></div></div></a>
+      <a href="https://wa.me/2347055176222" class="contact-card rounded-2xl p-4"><div class="flex items-center gap-3"><span class="text-xl">💬</span><div><p class="text-xs text-gray-400 tracking-wider">WHATSAPP</p><p class="font-bold">0705&nbsp;517&nbsp;6222</p></div></div></a>
+    </div>
+    <div class="flex flex-wrap justify-center gap-3 mt-8">
+      <a href="https://wa.me/2347055176222?text=Hi%20Sele,%20I%20want%20a%20website%20from%20The%20Sele%20Group" class="btn-green px-7 py-3.5 rounded-full font-bold">Chat on WhatsApp</a>
+      <a href="mailto:atelesile2017@gmail.com" class="glass px-7 py-3.5 rounded-full font-bold">Send Email</a>
+      <a href="tel:+2347032553992" class="glass px-7 py-3.5 rounded-full font-bold">Call&nbsp;Now</a>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-6 text-sm text-gray-500 border-t border-white/10 px-5">
+  © 2026 The Sele Group | Atele Siletoboulagha (Sele) - Benin City, Edo State, Nigeria. Built with HTML, CSS, Tailwind &amp; JavaScript.
+</footer>
+
+<script>
+  const menuButton = document.getElementById("menu-button");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  const closeMobileMenu = () => {
+    mobileMenu.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation");
+    menuButton.textContent = "☰";
+  };
+
+  menuButton.addEventListener("click", () => {
+    const isOpen = mobileMenu.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    menuButton.textContent = isOpen ? "×" : "☰";
+  });
+
+  mobileMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeMobileMenu);
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.matchMedia("(min-width: 768px)").matches) {
+      closeMobileMenu();
+    }
+  });
+</script>
+
+</body>
+</html>
